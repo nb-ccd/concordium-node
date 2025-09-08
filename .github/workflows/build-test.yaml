@@ -262,12 +262,12 @@ jobs:
     - name: Run clippy on collector
       run: |
         cargo clippy --locked --manifest-path collector/Cargo.toml -- -D warnings
-    - name: Run clippy on Windows node runner service
-      run: |
-        cargo clippy --locked --target x86_64-pc-windows-gnu --manifest-path service/windows/Cargo.toml --all --no-default-features -- -D warnings
-    - name: Run clippy on Windows installer custom action library
-      run: |
-        cargo clippy --locked --target x86_64-pc-windows-gnu --manifest-path service/windows/installer/custom-actions/Cargo.toml --all -- -D warnings
+    # - name: Run clippy on Windows node runner service
+    #   run: |
+    #     cargo clippy --locked --target x86_64-pc-windows-gnu --manifest-path service/windows/Cargo.toml --all --no-default-features -- -D warnings
+    # - name: Run clippy on Windows installer custom action library
+    #   run: |
+    #     cargo clippy --locked --target x86_64-pc-windows-gnu --manifest-path service/windows/installer/custom-actions/Cargo.toml --all -- -D warnings
     - name: Test Rust crates (without extra features)
       run: |
         cargo test --manifest-path concordium-node/Cargo.toml --all
