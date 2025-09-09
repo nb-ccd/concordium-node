@@ -286,8 +286,6 @@ jobs:
     - name: Test Rust crates (with feature 'network_dump')
       run: |
         cargo test --manifest-path concordium-node/Cargo.toml --all --features=network_dump
-    
-    # WIP: coverage reporting:
     - name: Check for .profraw files
       run: |
         find . -type f -name "*.profraw"
